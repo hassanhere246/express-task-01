@@ -6,4 +6,4 @@ const userSchema = new mongoose.Schema({
     isActive: Boolean,
 });
 
-module.exports = mongoose.model("User", userSchema); // lowercase same as definition
+module.exports = mongoose.model("User", userSchema); 
